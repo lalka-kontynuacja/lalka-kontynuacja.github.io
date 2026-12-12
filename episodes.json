@@ -3,5 +3,22 @@
   "author": "Aleksander F.",
   "pdf": "Lalka-Kontynuacja.pdf",
   "cover_pages": 1,
-  "episodes": []
+  "episodes": [
+    {
+      "number": 1,
+      "title": "List o czterech groszach",
+      "message_id": "bTPLoVP9b5m07a95",
+      "message_url": "https://chatrag.app/m/bTPLoVP9b5m07a95",
+      "illustration_id": "jLiYg8bkvtaV6doK",
+      "illustration_url": "https://chatrag.app/m/jLiYg8bkvtaV6doK",
+      "instagram_url": "https://www.instagram.com/p/Dg20GiAkTI-/",
+      "published_date": "2026-12-12",
+      "page_start": 2,
+      "page_end": 5,
+      "cover_page": 2,
+      "content_page_start": 3,
+      "content_page_end": 5,
+      "source_pdf_sha256": "5284e131715c37387422b119f7e040f1ce6f71b6212d91591444c8e5f2b8874d"
+    }
+  ]
 }
