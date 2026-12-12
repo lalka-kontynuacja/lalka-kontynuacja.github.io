@@ -18,7 +18,9 @@
       "cover_page": 2,
       "content_page_start": 3,
       "content_page_end": 5,
-      "source_pdf_sha256": "5284e131715c37387422b119f7e040f1ce6f71b6212d91591444c8e5f2b8874d"
+      "source_pdf_sha256": "5284e131715c37387422b119f7e040f1ce6f71b6212d91591444c8e5f2b8874d",
+      "processed_pdf_sha256": "51ac77ca5d585b039b0bc2a887b702b72d1ef6b16633321ef42e2a48073a69e9",
+      "postprocessing": "Removed created with chatrag.app footer and associated footer hyperlink from all content pages; original ChatRAG export unchanged."
     }
   ]
 }
