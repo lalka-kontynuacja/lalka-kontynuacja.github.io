@@ -11,7 +11,7 @@
       "message_url": "https://chatrag.app/m/bTPLoVP9b5m07a95",
       "illustration_id": "jLiYg8bkvtaV6doK",
       "illustration_url": "https://chatrag.app/m/jLiYg8bkvtaV6doK",
-      "instagram_url": "https://www.instagram.com/p/Dg2-31NkREO/",
+      "instagram_url": "https://www.instagram.com/p/Dg3BftqkRg2/",
       "published_date": "2026-12-12",
       "page_start": 2,
       "page_end": 7,
@@ -19,8 +19,8 @@
       "content_page_start": 3,
       "content_page_end": 7,
       "source_pdf_sha256": "5284e131715c37387422b119f7e040f1ce6f71b6212d91591444c8e5f2b8874d",
-      "processed_pdf_sha256": "39978ac4177091932f5a8f781337b4d7695472a7e74ab162ff85924b9a0f0352",
-      "previous_instagram_url": "https://www.instagram.com/p/Dg20GiAkTI-/",
+      "processed_pdf_sha256": "7954f62eb7dadc742aea7447af053433ca2c5e81311d79f8b1a6a6dee3f7ab9e",
+      "previous_instagram_url": "https://www.instagram.com/p/Dg2-31NkREO/",
       "display_title": "1. List o czterech groszach",
       "content_number_start": 1,
       "content_number_end": 5,
@@ -32,7 +32,11 @@
         "title_pt": 22,
         "cover_title_pt": 34,
         "arabic_episode_number": true,
-        "title_quotes": false
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
       },
       "pdf_postprocessing": "Reflowed complete ChatRAG export using Cormorant Garamond 18 pt, title 22 pt, cover title 34 pt, #FDF6EC background, black body, Arabic episode prefix and centered page numbers. Export unchanged; footer omitted."
     }
