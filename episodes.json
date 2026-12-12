@@ -38,7 +38,10 @@
         ],
         "number_same_font_and_size_as_title": true
       },
-      "pdf_postprocessing": "Reflowed complete ChatRAG export using Cormorant Garamond 18 pt, title 22 pt, cover title 34 pt, #FDF6EC background, black body, Arabic episode prefix and centered page numbers. Export unchanged; footer omitted."
+      "pdf_postprocessing": "Reflowed complete ChatRAG export using Cormorant Garamond 18 pt, title 22 pt, cover title 34 pt, #FDF6EC background, black body, Arabic episode prefix and centered page numbers. Export unchanged; footer omitted.",
+      "facebook_post_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid025WgNwysbvH7DnQQN16fABnR4jf6Zak1kZaqTznk99RLL676nJoe6G5bpNabqZeYnl&id=61597576436945",
+      "facebook_reel_url": "https://www.facebook.com/reel/1466734475636131/",
+      "facebook_published_date": "2026-12-12"
     }
   ]
 }
