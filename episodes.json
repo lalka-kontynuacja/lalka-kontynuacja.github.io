@@ -44,7 +44,12 @@
       "facebook_published_date": "2026-12-12",
       "previous_facebook_post_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid025WgNwysbvH7DnQQN16fABnR4jf6Zak1kZaqTznk99RLL676nJoe6G5bpNabqZeYnl&id=61597576436945",
       "previous_facebook_reel_url": "https://www.facebook.com/reel/1466734475636131/",
-      "facebook_combined_post": true
+      "facebook_combined_post": true,
+      "youtube_url": "https://youtu.be/fyjQKvsRfhk",
+      "youtube_video_id": "fyjQKvsRfhk",
+      "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
+      "youtube_playlist_id": "PLVoQWixB3ujU",
+      "youtube_published_date": "2026-12-13"
     }
   ]
 }
