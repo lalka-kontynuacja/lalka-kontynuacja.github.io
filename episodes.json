@@ -50,6 +50,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-13"
+    },
+    {
+      "number": 2,
+      "title": "Róża na pasie",
+      "display_title": "2. Róża na pasie",
+      "message_id": "kslDqcdBxXFdUgHB",
+      "message_url": "https://chatrag.app/m/kslDqcdBxXFdUgHB",
+      "illustration_id": "KGHlPBfJ4oxr2Aeu",
+      "illustration_url": "https://chatrag.app/m/KGHlPBfJ4oxr2Aeu",
+      "instagram_url": "https://www.instagram.com/p/Dg5Z-jllIqR/",
+      "published_date": "2026-12-13",
+      "page_start": 8,
+      "page_end": 11,
+      "cover_page": 8,
+      "content_page_start": 9,
+      "content_page_end": 11,
+      "content_number_start": 6,
+      "content_number_end": 8,
+      "source_pdf_sha256": "8f8c0446fe13acdfccc9fbc9bbf403484f6dfbb9ea35c46626c4e25cdfc2a04b",
+      "processed_pdf_sha256": "9fef5c7798b1bbb1b6ea65ece10fdd148c00e121be52684b8127e449a10446b6",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
