@@ -93,6 +93,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-13"
+    },
+    {
+      "number": 3,
+      "title": "W rękawiczkach",
+      "display_title": "3. W rękawiczkach",
+      "message_id": "yaQj75ExRazmH1BI",
+      "message_url": "https://chatrag.app/m/yaQj75ExRazmH1BI",
+      "illustration_id": "if0LdPvM3xlKWeNN",
+      "illustration_url": "https://chatrag.app/m/if0LdPvM3xlKWeNN",
+      "instagram_url": "https://www.instagram.com/p/Dg8EAuamO2w/",
+      "published_date": "2026-12-14",
+      "page_start": 12,
+      "page_end": 16,
+      "cover_page": 12,
+      "content_page_start": 13,
+      "content_page_end": 16,
+      "content_number_start": 9,
+      "content_number_end": 12,
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      },
+      "source_pdf_sha256": "c4a4ba3d1376902e30bf3db73d1cc9eb020069e54837086c228cf5747ed1989a",
+      "processed_pdf_sha256": "d6166ec85486ac80202e8c91fb04ae093afa6304a2ac7d99c29d91d227f73fc6"
     }
   ]
 }
