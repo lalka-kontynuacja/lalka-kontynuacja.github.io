@@ -126,7 +126,16 @@
         "number_same_font_and_size_as_title": true
       },
       "source_pdf_sha256": "c4a4ba3d1376902e30bf3db73d1cc9eb020069e54837086c228cf5747ed1989a",
-      "processed_pdf_sha256": "d6166ec85486ac80202e8c91fb04ae093afa6304a2ac7d99c29d91d227f73fc6"
+      "processed_pdf_sha256": "d6166ec85486ac80202e8c91fb04ae093afa6304a2ac7d99c29d91d227f73fc6",
+      "facebook_post_url": "https://www.facebook.com/reel/3485501411622418/",
+      "facebook_reel_url": "https://www.facebook.com/reel/3485501411622418/",
+      "facebook_combined_post": true,
+      "facebook_published_date": "2026-12-14",
+      "youtube_url": "https://youtu.be/eVg9H_5_s38",
+      "youtube_video_id": "eVg9H_5_s38",
+      "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
+      "youtube_playlist_id": "PLVoQWixB3ujU",
+      "youtube_published_date": "2026-12-14"
     }
   ]
 }
