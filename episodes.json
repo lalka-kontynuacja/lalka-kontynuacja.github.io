@@ -136,6 +136,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-14"
+    },
+    {
+      "number": 4,
+      "title": "Bilet wizytowy",
+      "display_title": "4. Bilet wizytowy",
+      "message_id": "fhOgO0RNnPdQTMQ4",
+      "message_url": "https://chatrag.app/m/fhOgO0RNnPdQTMQ4",
+      "illustration_id": "LxAMb32SkqslaJui",
+      "illustration_url": "https://chatrag.app/m/LxAMb32SkqslaJui",
+      "instagram_url": "https://www.instagram.com/p/Dg-1fJbFV4m/",
+      "published_date": "2026-12-15",
+      "page_start": 17,
+      "page_end": 20,
+      "cover_page": 17,
+      "content_page_start": 18,
+      "content_page_end": 20,
+      "content_number_start": 13,
+      "content_number_end": 15,
+      "source_pdf_sha256": "f66aae591ebcbfc777072f030b3b61d6843ccb0fcb99f6be561f6d593b34b13b",
+      "processed_pdf_sha256": "262ac7dd5bb7426711d5baa7e1c5d386d948f83e3059ce99e3074c4b1f6f3a51",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
