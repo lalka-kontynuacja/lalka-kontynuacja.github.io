@@ -179,6 +179,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-15"
+    },
+    {
+      "number": 5,
+      "title": "Odpowiedź Izabeli",
+      "display_title": "5. Odpowiedź Izabeli",
+      "message_id": "kolfssKVCPNT5Iai",
+      "message_url": "https://chatrag.app/m/kolfssKVCPNT5Iai",
+      "illustration_id": "9s2lDiPlr7hLy3BU",
+      "illustration_url": "https://chatrag.app/m/9s2lDiPlr7hLy3BU",
+      "instagram_url": "https://www.instagram.com/p/DhBIRsBESQT/",
+      "published_date": "2026-12-16",
+      "page_start": 21,
+      "page_end": 23,
+      "cover_page": 21,
+      "content_page_start": 22,
+      "content_page_end": 23,
+      "content_number_start": 16,
+      "content_number_end": 17,
+      "source_pdf_sha256": "e4feea17d0e0195b1c330ee8c04f41fde934fca1d6a65ffd94209ffca8ab5828",
+      "processed_pdf_sha256": "a273d2f656f4cd369d741ca098a6fe8fd82d38a3a608632353160fc71741e42c",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
