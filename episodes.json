@@ -222,6 +222,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-16"
+    },
+    {
+      "number": 6,
+      "title": "Obie ręce",
+      "display_title": "6. Obie ręce",
+      "message_id": "NQ9cfNMmst3arljI",
+      "message_url": "https://chatrag.app/m/NQ9cfNMmst3arljI",
+      "illustration_id": "S6Pygi9zJXDm30ZY",
+      "illustration_url": "https://chatrag.app/m/S6Pygi9zJXDm30ZY",
+      "instagram_url": "https://www.instagram.com/p/DhDrmpsEarm/",
+      "published_date": "2026-12-17",
+      "page_start": 24,
+      "page_end": 26,
+      "cover_page": 24,
+      "content_page_start": 25,
+      "content_page_end": 26,
+      "content_number_start": 18,
+      "content_number_end": 19,
+      "source_pdf_sha256": "ca2e96d0026cfc93acb5936716268363018ece90660d3958c5c05c94a16acbf4",
+      "processed_pdf_sha256": "d2e4532bf2b959f5c686dcd85b3f407d61efa41df1b32878b422351dae84b0f0",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
