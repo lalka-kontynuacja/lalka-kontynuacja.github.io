@@ -259,7 +259,12 @@
       "facebook_post_url": "https://www.facebook.com/reel/1611774240633730/",
       "facebook_reel_url": "https://www.facebook.com/reel/1611774240633730/",
       "facebook_combined_post": true,
-      "facebook_published_date": "2026-12-17"
+      "facebook_published_date": "2026-12-17",
+      "youtube_url": "https://www.youtube.com/watch?v=Fi7Z-DsRF4c",
+      "youtube_video_id": "Fi7Z-DsRF4c",
+      "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
+      "youtube_playlist_id": "PLVoQWixB3ujU",
+      "youtube_published_date": "2026-12-17"
     }
   ]
 }
