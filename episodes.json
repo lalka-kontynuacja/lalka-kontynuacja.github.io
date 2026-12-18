@@ -265,6 +265,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-17"
+    },
+    {
+      "number": 7,
+      "title": "Na odwrocie recepty",
+      "display_title": "7. Na odwrocie recepty",
+      "message_id": "P9l1wjWRGNNVonDo",
+      "message_url": "https://chatrag.app/m/P9l1wjWRGNNVonDo",
+      "illustration_id": "GgZVm6KBZYy3PCBp",
+      "illustration_url": "https://chatrag.app/m/GgZVm6KBZYy3PCBp",
+      "instagram_url": "https://www.instagram.com/p/DhGQNR3ETnz/",
+      "published_date": "2026-12-18",
+      "page_start": 27,
+      "page_end": 30,
+      "cover_page": 27,
+      "content_page_start": 28,
+      "content_page_end": 30,
+      "content_number_start": 20,
+      "content_number_end": 22,
+      "source_pdf_sha256": "78093f47977f3d17a04d6904060ecb0f11ce34f7a2b6ba77b491868aa5a8608a",
+      "processed_pdf_sha256": "bfc33525c437855614e52f80d552ff45be6e5daf7787b32666cf783d63e4403c",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
