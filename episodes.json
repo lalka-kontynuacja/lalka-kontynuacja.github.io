@@ -308,6 +308,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-18"
+    },
+    {
+      "number": 8,
+      "title": "Na drugiej stronie recepty",
+      "display_title": "8. Na drugiej stronie recepty",
+      "message_id": "wGyknF9L78o4VDng",
+      "message_url": "https://chatrag.app/m/wGyknF9L78o4VDng",
+      "illustration_id": "N2DWeFB6qbR4v34t",
+      "illustration_url": "https://chatrag.app/m/N2DWeFB6qbR4v34t",
+      "instagram_url": "https://www.instagram.com/p/DhI2SIhER0r/",
+      "published_date": "2026-12-19",
+      "page_start": 31,
+      "page_end": 33,
+      "cover_page": 31,
+      "content_page_start": 32,
+      "content_page_end": 33,
+      "content_number_start": 23,
+      "content_number_end": 24,
+      "source_pdf_sha256": "e383b1112513e6e59629a6566dd586750bc834790c90b1eb3cfbbfd44707a195",
+      "processed_pdf_sha256": "334e2fe99bb10bffc99b7689d6adeb3183c343589be179eb2520ca8247fcd89b",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ]
 }
