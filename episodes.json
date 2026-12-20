@@ -341,6 +341,49 @@
           "lnum"
         ],
         "number_same_font_and_size_as_title": true
+      },
+      "facebook_post_url": "https://www.facebook.com/reel/1191757179971681",
+      "facebook_reel_url": "https://www.facebook.com/reel/1191757179971681",
+      "facebook_combined_post": true,
+      "facebook_published_date": "2026-12-20",
+      "youtube_url": "https://youtube.com/shorts/fi2WPuAFMuA",
+      "youtube_video_id": "fi2WPuAFMuA",
+      "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
+      "youtube_playlist_id": "PLVoQWixB3ujU",
+      "youtube_published_date": "2026-12-20"
+    },
+    {
+      "number": 9,
+      "title": "Berlinka w deszczu",
+      "display_title": "9. Berlinka w deszczu",
+      "message_id": "XOPepGzfPNQidkGB",
+      "message_url": "https://chatrag.app/m/XOPepGzfPNQidkGB",
+      "illustration_id": "6MfpKPGklu2nToBd",
+      "illustration_url": "https://chatrag.app/m/6MfpKPGklu2nToBd",
+      "instagram_url": "https://www.instagram.com/p/DhLcbZwEXm8/",
+      "published_date": "2026-12-20",
+      "page_start": 35,
+      "page_end": 40,
+      "cover_page": 35,
+      "content_page_start": 36,
+      "content_page_end": 40,
+      "content_number_start": 25,
+      "content_number_end": 29,
+      "source_pdf_sha256": "70f8f3dd4780a05b91d59a419cd189eb521ae7f5af5a34137c409c6c9cdabb61",
+      "processed_pdf_sha256": "ab7c98e64efb3dcb3de78d011bc9ece1a2c1c523930b862ca51828229f0e5bac",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
       }
     }
   ],
