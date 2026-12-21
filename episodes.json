@@ -394,6 +394,40 @@
       "youtube_channel_id": "UCclmPEK-RN5Wf87jjYV0WHg",
       "youtube_playlist_id": "PLVoQWixB3ujU",
       "youtube_published_date": "2026-12-20"
+    },
+    {
+      "number": 10,
+      "title": "Ostatni kurs berlinki",
+      "display_title": "10. Ostatni kurs berlinki",
+      "message_id": "OtWMbI5jM5QmyzeD",
+      "message_url": "https://chatrag.app/m/OtWMbI5jM5QmyzeD",
+      "illustration_id": "2XIQWcrhHR2behQz",
+      "illustration_url": "https://chatrag.app/m/2XIQWcrhHR2behQz",
+      "instagram_url": "https://www.instagram.com/p/DhN_CLtmCRc/",
+      "published_date": "2026-12-21",
+      "page_start": 41,
+      "page_end": 46,
+      "cover_page": 41,
+      "content_page_start": 42,
+      "content_page_end": 46,
+      "content_number_start": 30,
+      "content_number_end": 34,
+      "source_pdf_sha256": "1f82d0996ea5aa7a4989115401d82998e8101e4cf8f69366b20c3b20ec9febe9",
+      "processed_pdf_sha256": "c7628eeb41bf0ac20aaad5e3e420158dcfea08b989d1b969f7adccd7639aaab6",
+      "pdf_style": {
+        "background": "#FDF6EC",
+        "body_font": "Cormorant Garamond Regular",
+        "body_pt": 18,
+        "body_color": "#000000",
+        "title_pt": 22,
+        "cover_title_pt": 34,
+        "arabic_episode_number": true,
+        "title_quotes": false,
+        "title_features": [
+          "lnum"
+        ],
+        "number_same_font_and_size_as_title": true
+      }
     }
   ],
   "toc_pages": 1
