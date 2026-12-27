@@ -30,7 +30,7 @@ jobs:
           pdf=Lalka-Kontynuacja-Aleksander-F.pdf
           test -s "$pdf"
           mkdir _site
-          cp README.md episodes.json "$pdf" _site/
+          cp favicon.ico apple-touch-icon.png README.md episodes.json "$pdf" _site/
           cp "$pdf" _site/lalka-kontynuacja-aleksander-f.pdf
           cmp "_site/$pdf" _site/lalka-kontynuacja-aleksander-f.pdf
       - uses: actions/upload-pages-artifact@v4
