@@ -24,15 +24,13 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - name: Publish both URL spellings from one source PDF
+      - name: Prepare ebook for publication
         run: |
           set -euo pipefail
-          pdf=Lalka-Kontynuacja-Aleksander-F.pdf
+          pdf=lalka-kontynuacja-aleksander-f.pdf
           test -s "$pdf"
           mkdir _site
           cp favicon.ico apple-touch-icon.png README.md episodes.json "$pdf" _site/
-          cp "$pdf" _site/lalka-kontynuacja-aleksander-f.pdf
-          cmp "_site/$pdf" _site/lalka-kontynuacja-aleksander-f.pdf
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
